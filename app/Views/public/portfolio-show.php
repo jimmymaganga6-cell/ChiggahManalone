@@ -1,0 +1,2 @@
+<section class="page-hero"><div class="container"><div class="chip"><?= e($item['category']) ?></div><h1><?= e($item['title']) ?></h1><p><?= e($item['client']) ?> · <?= e($item['year']) ?></p></div></section>
+<section class="section"><div class="narrow card"><p><?= e($item['summary']) ?></p><p><?= nl2br(e($item['description'])) ?></p><a class="btn btn-copper" href="<?= e(url('quote')) ?>">Start a similar project</a></div></section>

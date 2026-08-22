@@ -1,0 +1,7 @@
+# Chiggah Manalone — ignore local install artifacts
+storage/installed.lock
+storage/logs/
+public/uploads/products/*
+public/uploads/documents/*
+public/uploads/tickets/*
+!public/uploads/**/index.html
